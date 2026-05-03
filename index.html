@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Employee Payroll</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo-content">
+      <img src="https://www.bridgelabz.com/assets/images/BridgeLabz%20New%20Logo.svg" alt="Logo">
+      <div>
+        <span class="emp-text">EMPLOYEE</span><br>
+        <span class="emp-text emp-payroll">PAYROLL</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="form-container">
+    <form class="form" onsubmit="return validateForm()">
+      <h1 class="form-title">Employee Payroll Form</h1>
+
+      <div class="form-row">
+        <label>Name</label>
+        <div class="input-box">
+          <input type="text" id="name" class="input" placeholder="Enter your name">
+          <span id="name-error" class="error"></span>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <label>Start Date</label>
+        <input type="date" id="startDate" class="input">
+        <span id="date-error" class="error"></span>
+      </div>
+
+      <div class="button-row">
+        <button type="submit" class="submit-btn">Submit</button>
+        <button type="reset" class="reset-btn">Reset</button>
+      </div>
+    </form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
