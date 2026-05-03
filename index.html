@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Employee Payroll</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo-content">
+      <img src="https://www.bridgelabz.com/assets/images/BridgeLabz%20New%20Logo.svg" alt="Logo">
+      <div>
+        <span class="emp-text">EMPLOYEE</span><br>
+        <span class="emp-text emp-payroll">PAYROLL</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="form-container">
+    <form class="form">
+      <h1 class="form-title">Employee Payroll Form</h1>
+
+      <div class="form-row">
+        <label>Name</label>
+        <input type="text" class="input" placeholder="Enter your name">
+      </div>
+
+      <div class="form-row">
+        <label>Gender</label>
+        <label class="option"><input type="radio" name="gender" value="Male"> Male</label>
+        <label class="option"><input type="radio" name="gender" value="Female"> Female</label>
+      </div>
+
+      <div class="form-row">
+        <label>Department</label>
+        <label class="option"><input type="checkbox" value="HR"> HR</label>
+        <label class="option"><input type="checkbox" value="Sales"> Sales</label>
+        <label class="option"><input type="checkbox" value="Finance"> Finance</label>
+        <label class="option"><input type="checkbox" value="Engineer"> Engineer</label>
+      </div>
+
+      <div class="form-row">
+        <label>Salary</label>
+        <input type="range" min="10000" max="50000" value="30000">
+        <output>30000</output>
+      </div>
+    </form>
+  </main>
+
+</body>
+</html>
