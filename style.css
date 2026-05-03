@@ -1,0 +1,95 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f7f7f7;
+}
+
+.header {
+  background-color: white;
+  padding: 15px 120px;
+}
+
+.logo-content {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-content img {
+  width: 50px;
+}
+
+.emp-text {
+  color: #82a70c;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.emp-payroll {
+  color: #42515f;
+}
+
+.form-container {
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+}
+
+.form {
+  background-color: white;
+  width: 65%;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 3px 6px #00000029;
+}
+
+.form-title {
+  color: #42515f;
+}
+
+.form-row {
+  display: flex;
+  align-items: center;
+  margin-top: 25px;
+  gap: 15px;
+}
+
+.form-row > label:first-child {
+  width: 140px;
+  font-size: 18px;
+  color: #42515f;
+}
+
+.input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #bdbdbd;
+  border-radius: 4px;
+}
+
+.option {
+  width: auto;
+}
+
+textarea {
+  height: 80px;
+}
+
+.button-row {
+  margin-top: 35px;
+}
+
+button {
+  padding: 10px 30px;
+  border: none;
+  border-radius: 4px;
+}
+
+.submit-btn {
+  background-color: #82a70c;
+  color: white;
+}
+
+.reset-btn {
+  background-color: #e2e2e2;
+}
